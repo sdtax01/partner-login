@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
+  body { @apply bg-canvas font-sans text-ink antialiased; margin: 0; overflow-x: hidden; }
+  h1, h2, h3 { @apply font-serif text-ink; letter-spacing: -0.01em; }
+  :focus-visible { outline: 3px solid #C6A15B; outline-offset: 2px; border-radius: 6px; }
+  :focus:not(:focus-visible) { outline: none; }
+  ::selection { background: #EBDDB9; }
+  button, [role='button'], a, select, summary { touch-action: manipulation; }
+  .tabular { font-variant-numeric: tabular-nums; }
+}
+
+@layer components {
+  .card { @apply rounded-2xl border border-line bg-white shadow-card; }
+  .input-base {
+    @apply block w-full min-h-[44px] rounded-lg border border-navy-200 bg-white px-3 py-2 text-base text-ink placeholder:text-ink-muted/70
+      transition-colors hover:border-navy-300 focus:border-gold-500 focus:outline-none focus:ring-2 focus:ring-gold-500/50 disabled:cursor-not-allowed disabled:bg-ivory-100 disabled:text-ink-muted;
+  }
+  .input-invalid { @apply border-danger-600 focus:border-danger-600 focus:ring-danger-600/30; }
+}
+
+/* Skeleton shimmer is decorative; disabled for reduced motion below */
+.skeleton { position: relative; overflow: hidden; background: #ECE8DC; border-radius: 0.5rem; }
+.skeleton::after {
+  content: ''; position: absolute; inset: 0; transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.65), transparent);
+  animation: shimmer 1.3s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important; animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important; scroll-behavior: auto !important;
+  }
+  .skeleton::after { display: none; }
+}
+
+@media print { .no-print { display: none !important; } }
