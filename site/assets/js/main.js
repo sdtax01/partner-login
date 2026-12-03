@@ -36,7 +36,7 @@
   if (burger) burger.addEventListener('click', function () { setDrawer(burger.getAttribute('aria-expanded') !== 'true'); });
   if (scrim) scrim.addEventListener('click', function () { setDrawer(false); });
   doc.addEventListener('keydown', function (e) { if (e.key === 'Escape') setDrawer(false); });
-  window.addEventListener('resize', function () { if (window.innerWidth > 960) setDrawer(false); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 1200) setDrawer(false); });
 
   /* ---------- page transitions ---------- */
   var fade = $('.page-fade');

@@ -51,14 +51,14 @@ def _hero_svg():
         lines.append(f'<line x1="{cx}" y1="{cy}" x2="{x:.1f}" y2="{y:.1f}" class="pn-line"/>')
         nodes.append(f'<g class="pn-node" style="--d:{i * 0.35:.2f}s"><circle cx="{x:.1f}" cy="{y:.1f}" r="30"/>'
                      f'<circle cx="{x:.1f}" cy="{y - 6:.1f}" r="6.5" class="pn-p"/><path d="M{x - 11:.1f} {y + 13:.1f}a11 11 0 0 1 22 0" class="pn-p"/></g>')
-    return (f'<svg class="partner-art" viewBox="0 0 520 430" role="img" aria-label="Illustration: partners connected to Shree Digitax Solutions through shared growth">'
+    return (f'<svg class="partner-art" viewBox="0 0 520 420" role="img" aria-label="Illustration: partners connected to Shree Digitax Solutions through shared growth">'
             '<defs><radialGradient id="pg1" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#F8EBCB"/><stop offset="1" stop-color="#C6A15B"/></radialGradient>'
             '<linearGradient id="pg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#761D2B"/><stop offset="1" stop-color="#A52235"/></linearGradient></defs>'
             '<circle cx="260" cy="215" r="196" class="pn-halo"/>' + "".join(lines) +
             f'<circle cx="{cx}" cy="{cy}" r="68" fill="url(#pg2)"/><circle cx="{cx}" cy="{cy}" r="68" class="pn-ring"/>'
             f'<text x="{cx}" y="{cy + 16}" text-anchor="middle" class="pn-rs">₹</text>' + "".join(nodes) +
-            f'<g class="pn-chip"><rect x="30" y="338" width="128" height="46" rx="23"/><text x="94" y="368" text-anchor="middle">{SHARE_COMPANY}% Shree Digitax</text></g>'
-            f'<g class="pn-chip pn-chip--gold"><rect x="362" y="338" width="128" height="46" rx="23"/><text x="426" y="368" text-anchor="middle">{SHARE_PARTNER}% Collaborator</text></g>'
+            f'<g class="pn-chip"><rect x="8" y="338" width="188" height="52" rx="26"/><text x="102" y="371" text-anchor="middle">{SHARE_COMPANY}% Shree Digitax</text></g>'
+            f'<g class="pn-chip pn-chip--gold"><rect x="324" y="338" width="188" height="52" rx="26"/><text x="418" y="371" text-anchor="middle">{SHARE_PARTNER}% Collaborator</text></g>'
             '</svg>')
 
 
