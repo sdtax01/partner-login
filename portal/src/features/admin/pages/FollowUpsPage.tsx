@@ -56,7 +56,7 @@ export default function FollowUpsPage() {
   return (
     <>
       <PageHeader title="Follow-ups" description={esc ? `All follow-up tasks. Overdue by ${esc} hours or more counts as escalated.` : 'All follow-up tasks across partners.'} />
-      <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+      <div className="mb-4 flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
         <Tabs label="Follow-up filter" value={filter} onChange={(v) => setFilter(v as FollowUpFilter)} tabs={FILTERS.map((f) => ({ id: f, label: FOLLOWUP_FILTER_LABEL[f], count: q.data ? count(f) : undefined }))} />
         <SearchBox value={text} onChange={setText} label="Search follow-ups" placeholder="Client, partner or task" />
       </div>

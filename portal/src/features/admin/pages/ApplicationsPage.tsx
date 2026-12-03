@@ -45,7 +45,7 @@ export default function ApplicationsPage() {
   return (
     <>
       <PageHeader title="Partner applications" description="Review people who applied to join the partner network." />
-      <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+      <div className="mb-4 flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
         <Tabs label="Application status" value={status} onChange={(v) => setStatus(v as ApplicationFilter['status'])}
           tabs={(['pending', 'approved', 'rejected', 'all'] as const).map((s) => ({ id: s, label: s === 'all' ? 'All' : LABEL[s], count: rows ? counts[s] : undefined }))} />
         <SearchBox value={text} onChange={setText} label="Search applications" placeholder="Name, code, email, city or mobile" />
