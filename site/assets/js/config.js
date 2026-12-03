@@ -8,7 +8,7 @@
 window.SDT_CONFIG = {
   whatsapp: '917030827708',
   email: 'accounts@shreedigitax.com',
-  formEndpoint: '',
-  apiBase: '',
+  formEndpoint: 'https://futkyvvtxsxwuywxoraj.supabase.co/functions/v1/enquiry',
+  apiBase: 'https://futkyvvtxsxwuywxoraj.supabase.co/functions/v1/enquiry',
   trackingEnabled: true
 };
